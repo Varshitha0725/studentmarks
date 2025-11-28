@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/studentmarks/static/css/main.c56ba9ed.css",
+    "main.js": "/studentmarks/static/js/main.3f3100f2.js",
+    "index.html": "/studentmarks/index.html",
+    "main.c56ba9ed.css.map": "/studentmarks/static/css/main.c56ba9ed.css.map",
+    "main.3f3100f2.js.map": "/studentmarks/static/js/main.3f3100f2.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c56ba9ed.css",
+    "static/js/main.3f3100f2.js"
+  ]
+}
